@@ -13,6 +13,7 @@ import { LoggingInterceptor } from './common/interceptors/logging.interceptor';
 import { TransformInterceptor } from './common/interceptors/transform.interceptor';
 import { AuditModule } from './modules/audit/audit.module';
 import { AuthModule } from './modules/auth/auth.module';
+import { AutoInvestModule } from './modules/auto-invest/auto-invest.module';
 import { HoldingsModule } from './modules/holdings/holdings.module';
 import { MarketModule } from './modules/market/market.module';
 import { PortfoliosModule } from './modules/portfolios/portfolios.module';
@@ -46,6 +47,7 @@ const databaseImports = process.env.DATABASE_URL
     TransactionsModule,
     MarketModule,
     ReviewsModule,
+    AutoInvestModule,
   ],
   providers: [
     { provide: APP_GUARD, useClass: ThrottlerGuard },
